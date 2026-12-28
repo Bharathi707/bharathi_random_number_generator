@@ -1,0 +1,20 @@
+{
+  "name": "bharathi_random_number_generator",
+  "version": "1.0.0",
+  "description": "Random Number Generator",
+  "homepage": "https://github.com/Bharathi707/bharathi_random_number_generator#readme",
+  "bugs": {
+    "url": "https://github.com/Bharathi707/bharathi_random_number_generator/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bharathi707/bharathi_random_number_generator.git"
+  },
+  "license": "ISC",
+  "author": "Bharathi",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
